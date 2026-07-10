@@ -1,0 +1,6 @@
+{
+  "name": "勇者の遠征台帳",
+  "description": "ドラクエウォークのおみやげ収集状況を管理し、遠征計画を自動生成・記録できる勇者のための管理台帳です。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
